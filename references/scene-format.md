@@ -5,7 +5,7 @@ A list of scenes, back to back (`b` of one = `a` of the next), in seconds on the
 ```json
 {"bg":"paper","a":6.57,"b":8.5,"tr":"L","hd":"۲","person":"disc",
  "lines":[{"s":"t","w":[["من",6.57]]},
-          {"s":"b","w":[["سارام",6.7]],"size":189},
+          {"s":"b","w":[["ملیکام",6.7]],"size":189},
           {"s":"m","w":[["مهندس",7.3],["نرم‌افزار",7.84,"r"]]}]}
 ```
 
